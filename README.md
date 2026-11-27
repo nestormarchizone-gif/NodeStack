@@ -34,5 +34,5 @@ Cómo Ejecutar el Proyecto:
 -Navegar por las distintas secciones utilizando el menú principal.
 Autoría: 
 Proyecto académico desarrollado por:
-Nestor Raul Marchizone Barroso
+Nestor Raul Marchizone Barroso con colaboracion de 
 Veronica Elizabeth Gonzalez
